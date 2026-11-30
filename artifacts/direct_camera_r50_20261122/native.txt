@@ -1,0 +1,26 @@
+[enter]
+receipt=entry profile=stock epoch=174041104 9E=11 A9=0e 9D=0e 80=50 C1=0002be 00:52=0200 page=0
+receipt=result profile=A epoch=174041104 9E=11 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+ESD_RESTORED reg_read io_rc=0
+R50_OK action=enter epoch=174041104 page=0 esd=reg_read
+[candidate]
+receipt=entry profile=A epoch=174041104 9E=11 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+TX_OK 24:9E=0x91 page=0
+receipt=result profile=B epoch=174041104 9E=91 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+ESD_RESTORED reg_read io_rc=0
+R50_OK action=candidate epoch=174041104 page=0 esd=reg_read
+[revert]
+receipt=entry profile=B epoch=174041104 9E=91 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+TX_OK 24:9E=0x11 page=0
+receipt=result profile=A epoch=174041104 9E=11 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+ESD_RESTORED reg_read io_rc=0
+R50_OK action=revert epoch=174041104 page=0 esd=reg_read
+[stock]
+receipt=entry profile=A epoch=174041104 9E=11 A9=8e 9D=8e 80=90 C1=000010 00:52=0200 page=0
+receipt=result profile=stock epoch=174041104 9E=11 A9=0e 9D=0e 80=50 C1=0002be 00:52=0200 page=0
+ESD_RESTORED reg_read io_rc=0
+R50_OK action=stock epoch=174041104 page=0 esd=reg_read
+[stock-check]
+receipt=entry profile=stock epoch=174041104 9E=11 A9=0e 9D=0e 80=50 C1=0002be 00:52=0200 page=0
+ESD_RESTORED reg_read io_rc=0
+R50_OK action=stock-check epoch=174041104 page=0 esd=reg_read

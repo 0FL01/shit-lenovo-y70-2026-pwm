@@ -1,0 +1,302 @@
+{
+  "health": {
+    "cpus": 8,
+    "probe_hits": {
+      "wire": 299,
+      "wire_ret": 299,
+      "ctrl": 347,
+      "ctrl_ret": 347,
+      "hfi": 0,
+      "setmode": 6,
+      "setmode_ret": 6,
+      "display": 6,
+      "enable": 2,
+      "disable": 2,
+      "nolp": 0,
+      "switch": 4,
+      "set": 29,
+      "set_ret": 29
+    },
+    "missed": 0,
+    "lost": 0,
+    "trace_paired_calls": {
+      "wire": 299,
+      "ctrl": 347,
+      "setmode": 6,
+      "set": 29
+    }
+  },
+  "phases": {
+    "BASE": {
+      "status": "cold24",
+      "on_fps": 24,
+      "on_packets": 95,
+      "signature": [
+        "2D:83=0400",
+        "2D:F2=04",
+        "2D:CD=21",
+        "2D:98=0400",
+        "2D:99=0400",
+        "2D:A0=0000",
+        "2D:98=0300",
+        "2D:99=0500",
+        "2D:A0=0000"
+      ],
+      "last_requested_before_enable": 24,
+      "switch": [],
+      "late_switch24_packet_match": false,
+      "unqualified_late_packets": 0,
+      "host_calls": 134,
+      "controller_calls": 150,
+      "chronology": [
+        {
+          "event": "setmode",
+          "request": "24",
+          "reqflags": "0x8",
+          "fps": "120",
+          "flags": "0x48"
+        },
+        {
+          "event": "display",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "22",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "switch",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "21",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "4",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "5",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "disable"
+        },
+        {
+          "event": "set",
+          "kind": "6",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "7",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "setmode",
+          "request": "24",
+          "reqflags": "0x0",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "0",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "display",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "enable",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "1",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "3",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "19",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "4",
+          "fps": "24",
+          "flags": "0x0"
+        }
+      ],
+      "dcs_brightness_51": [
+        "510000",
+        "510000",
+        "511a24"
+      ],
+      "distinct_windows": 3
+    },
+    "RETURN": {
+      "status": "cold24",
+      "on_fps": 24,
+      "on_packets": 95,
+      "signature": [
+        "2D:83=0400",
+        "2D:F2=04",
+        "2D:CD=21",
+        "2D:98=0400",
+        "2D:99=0400",
+        "2D:A0=0000",
+        "2D:98=0300",
+        "2D:99=0500",
+        "2D:A0=0000"
+      ],
+      "last_requested_before_enable": 24,
+      "switch": [],
+      "late_switch24_packet_match": false,
+      "unqualified_late_packets": 0,
+      "host_calls": 103,
+      "controller_calls": 119,
+      "chronology": [
+        {
+          "event": "set",
+          "kind": "5",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "disable"
+        },
+        {
+          "event": "set",
+          "kind": "6",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "7",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "setmode",
+          "request": "24",
+          "reqflags": "0x0",
+          "fps": "24",
+          "flags": "0x48"
+        },
+        {
+          "event": "set",
+          "kind": "0",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "display",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "enable",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "1",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "3",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "19",
+          "fps": "24",
+          "flags": "0x0"
+        },
+        {
+          "event": "set",
+          "kind": "4",
+          "fps": "24",
+          "flags": "0x0"
+        }
+      ],
+      "dcs_brightness_51": [
+        "510000",
+        "510000",
+        "511a24"
+      ],
+      "distinct_windows": 3
+    },
+    "HOT": {
+      "status": "hot24_held",
+      "direct_120_to24": false,
+      "switch_history": [
+        {
+          "timing": "timing@7",
+          "nominal_fps": 120,
+          "packets": 14,
+          "signature": [
+            "2D:83=7700",
+            "2D:F2=00",
+            "2D:CD=01",
+            "2D:98=0300",
+            "2D:99=0500",
+            "2D:A0=0000"
+          ]
+        },
+        {
+          "timing": "timing@5",
+          "nominal_fps": 24,
+          "packets": 30,
+          "signature": [
+            "2D:83=0400",
+            "2D:F2=04",
+            "2D:CD=21",
+            "2D:98=0000",
+            "2D:99=0100",
+            "2D:A0=0001",
+            "2D:98=0400",
+            "2D:99=0400"
+          ]
+        }
+      ],
+      "dcs_brightness_51": [
+        "511a24",
+        "511a24"
+      ],
+      "distinct_windows": 3
+    }
+  },
+  "optics_wake": "BASE and HOT shared; RETURN a separate full wake"
+}
