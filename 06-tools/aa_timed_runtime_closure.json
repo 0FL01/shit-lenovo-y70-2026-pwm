@@ -1,0 +1,864 @@
+{
+  "status": "offline_boot_report_producer_reviewed_source_pins_updated_not_physically_qualified",
+  "profile": "aa",
+  "default_profile_unchanged": "p85",
+  "hardware_paths": [
+    "06-tools/run_p85_guarded_trial.py",
+    "06-tools/p85_guarded_trial.py",
+    "06-tools/stock_c1_sweep.py",
+    "06-tools/capture_ddic_c1.py",
+    "06-tools/p85_single_bit_plan.py",
+    "06-tools/dsi_trial_transaction.py",
+    "06-tools/a9_reproduction.py",
+    "06-tools/camera_capture_metadata.py",
+    "06-tools/run_dsi_mode_trial.py",
+    "06-tools/guarded_adb_socket.py",
+    "06-tools/p85_batched_envelope.py",
+    "06-tools/run_p85_batched_trial.py",
+    "06-tools/run_p85_timed_stock_trial.py",
+    "06-tools/host_adb_full_api_spike/offline_baseline_adb.py",
+    "06-tools/host_adb_full_api_spike/linux_adb_probe_dependencies.py",
+    "06-tools/host_private_sink_20261109/private_video_sink.py",
+    "06-tools/host_source_integration_20261109/inert_source_loader.py",
+    "06-tools/host_source_integration_20261109/inert_host_construction.py",
+    "06-tools/host_source_integration_20261109/fresh_private_directory.py",
+    "06-tools/host_source_integration_20261109/host_entrypoint.py",
+    "06-tools/aa_threshold_trial.py",
+    "06-tools/run_aa_timed_stock_trial.py",
+    "06-tools/aa_acquisition_validation.py"
+  ],
+  "finalizer_paths": [
+    "06-tools/run_p85_guarded_trial.py",
+    "06-tools/p85_guarded_trial.py",
+    "06-tools/stock_c1_sweep.py",
+    "06-tools/capture_ddic_c1.py",
+    "06-tools/p85_single_bit_plan.py",
+    "06-tools/dsi_trial_transaction.py",
+    "06-tools/a9_reproduction.py",
+    "06-tools/camera_capture_metadata.py",
+    "06-tools/run_dsi_mode_trial.py",
+    "06-tools/guarded_adb_socket.py",
+    "06-tools/p85_batched_envelope.py",
+    "06-tools/run_p85_batched_trial.py",
+    "06-tools/run_p85_timed_stock_trial.py",
+    "06-tools/host_adb_full_api_spike/offline_baseline_adb.py",
+    "06-tools/host_adb_full_api_spike/linux_adb_probe_dependencies.py",
+    "06-tools/host_private_sink_20261109/private_video_sink.py",
+    "06-tools/host_source_integration_20261109/inert_source_loader.py",
+    "06-tools/host_source_integration_20261109/inert_host_construction.py",
+    "06-tools/host_source_integration_20261109/fresh_private_directory.py",
+    "06-tools/host_source_integration_20261109/host_entrypoint.py",
+    "06-tools/aa_threshold_trial.py",
+    "06-tools/run_aa_timed_stock_trial.py",
+    "06-tools/aa_acquisition_validation.py",
+    "06-tools/aa_video_validation.py",
+    "06-tools/video_validation_split_20261109/video_validator_snapshot.py"
+  ],
+  "loader_paths": [
+    "06-tools/run_p85_guarded_trial.py",
+    "06-tools/p85_guarded_trial.py",
+    "06-tools/stock_c1_sweep.py",
+    "06-tools/capture_ddic_c1.py",
+    "06-tools/p85_single_bit_plan.py",
+    "06-tools/dsi_trial_transaction.py",
+    "06-tools/a9_reproduction.py",
+    "06-tools/camera_capture_metadata.py",
+    "06-tools/run_dsi_mode_trial.py",
+    "06-tools/guarded_adb_socket.py",
+    "06-tools/p85_batched_envelope.py",
+    "06-tools/run_p85_batched_trial.py",
+    "06-tools/run_p85_timed_stock_trial.py",
+    "06-tools/host_adb_full_api_spike/offline_baseline_adb.py",
+    "06-tools/host_adb_full_api_spike/linux_adb_probe_dependencies.py",
+    "06-tools/host_private_sink_20261109/private_video_sink.py",
+    "06-tools/host_source_integration_20261109/inert_host_construction.py",
+    "06-tools/host_source_integration_20261109/fresh_private_directory.py",
+    "06-tools/host_source_integration_20261109/host_entrypoint.py",
+    "06-tools/host_source_integration_20261109/inert_source_loader.py",
+    "06-tools/video_validation_split_20261109/offline_acceptance.py",
+    "06-tools/video_validation_split_20261109/host_evidence.py",
+    "06-tools/aa_threshold_trial.py",
+    "06-tools/aa_acquisition_validation.py",
+    "06-tools/run_aa_timed_stock_trial.py",
+    "06-tools/aa_video_validation.py",
+    "06-tools/video_validation_split_20261109/video_validator_snapshot.py"
+  ],
+  "changed_or_new_runtime_sha256": {
+    "06-tools/run_aa_timed_stock_trial.py": "f4107234d039606da3b9c3da195832d7a64a4ef1d1eb4c665615d1c928c5394c",
+    "06-tools/aa_threshold_trial.py": "131b35fba1e50bb36b3d0513726ae990786372e19d962b43e570d936c92d7aba",
+    "06-tools/aa_acquisition_validation.py": "2009d9d5a9845fca4fff27930ca699f58f57cf8049069f53a1dc0f9369418ad3",
+    "06-tools/aa_video_validation.py": "00843592492b245060e8aa3098ffd3ca7303af0f43ea67fa474c288111abcff4",
+    "06-tools/dsi_trial_transaction.py": "4407a55b3bc37e197e48c74673cff0626345124ca5163b4177ade9a567339ffa",
+    "06-tools/host_source_integration_20261109/inert_source_loader.py": "6dd008a6f9f55b11fbcb43270f9510a659d4f61f8b7fc3ae2c80ab863c41b40c",
+    "06-tools/host_source_integration_20261109/host_entrypoint.py": "e8b46e57909396b7c1cb8d5768290ed6e868f32061a3bb454715285da76be18e",
+    "06-tools/run_p85_guarded_trial.py": "fba1ec5dbb0f7592a4d0a3167589dadac2130370cbf886cecc1d588772fa97a5",
+    "06-tools/analyze_aa_threshold_trial.py": "0d66d69a2f79d78e18de6c05836d947dd1081e04a9e45e718d2f4c6d98ef70ae"
+  },
+  "worst_case_command_sizes": {
+    "stock": {
+      "service_bytes": 47875,
+      "shell_argv_bytes_including_nul": 47863,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "aa10": {
+      "service_bytes": 47840,
+      "shell_argv_bytes_including_nul": 47828,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "selectors": {
+      "service_bytes": 45093,
+      "shell_argv_bytes_including_nul": 45081,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "c1": {
+      "service_bytes": 35518,
+      "shell_argv_bytes_including_nul": 35506,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "esd_isolate": {
+      "service_bytes": 3025,
+      "shell_argv_bytes_including_nul": 3013,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "esd_restore": {
+      "service_bytes": 3005,
+      "shell_argv_bytes_including_nul": 2993,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    }
+  },
+  "tests": [
+    "06-tools/test_run_aa_timed_stock_trial.py",
+    "06-tools/host_source_integration_20261109/test_aa_source_profile.py",
+    "06-tools/test_aa_inherited_setup.py",
+    "06-tools/test_aa_video_validation.py",
+    "06-tools/host_source_integration_20261109/test_inert_source_loader.py",
+    "06-tools/test_aa_threshold_trial.py",
+    "06-tools/test_aa_writer_esd_isolation.py",
+    "06-tools/test_aa_saved_esd_failure.py",
+    "06-tools/test_aa_scene_instances.py"
+  ],
+  "live_device_operations": 0,
+  "commits_or_pushes": 0,
+  "independent_review": {
+    "runtime_sha256": "2a7d32b471a92718386ac2a3ab2b5771d60b234ca9d9976287f9f60c25bb1073",
+    "tests_normal": 44,
+    "tests_optimized": 44,
+    "additional_real_shell_faults": [
+      "cat",
+      "sha256sum",
+      "awk",
+      "rm"
+    ],
+    "hardware_admitted": false
+  },
+  "redraw_correction": {
+    "contract": "same_trial_settings_fragment_tree_v1",
+    "status": "offline_review_ready_not_full_stock_admission",
+    "runtime_acquisition_tests_normal": 67,
+    "runtime_acquisition_tests_optimized": 67,
+    "actual_saved_scene_parsing": {
+      "ready_nodes": 136,
+      "opened_nodes": 150,
+      "returned_equals_ready": true
+    },
+    "stock_ui_calibration_activity_seconds": [
+      0.058931,
+      0.049979,
+      0.050905
+    ],
+    "stock_ui_calibration_scope": "Separate sole-operator target-only UI observation; not full-stock timing/optical qualification",
+    "ui_xml_freshness": "Guarded owned file removed and absence verified before each dump; newly created file required",
+    "settle_limit": "1s total acceptance deadline, not transport wall bound; inherited version handshake timeout unchanged",
+    "prearm_policy": "Same actual fast path for all stages; fresh measured baseline full+prehold+3; no old-time subtraction",
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "focused_suite_tests_normal": 89,
+    "focused_suite_tests_optimized": 89,
+    "immediate_fast_transition_qualified": false,
+    "immediate_fast_transition_limit": "Calibration02 activity reads followed UIAutomator; strict runtime may reject a normal transition. Fresh identical-path stock baseline tests compatibility before arm."
+  },
+  "opening_readiness_correction": {
+    "contract": "same_trial_settings_fragment_tree_v2",
+    "status": "offline_review_ready_not_full_stock_admission",
+    "runtime_acquisition_tests_normal": 74,
+    "same_run_pair": {
+      "stable_raw_sha256": "84c73501853be4e8e843b7c217796f112e3d94eafa6a2614281526005a28cfab",
+      "pending_raw_sha256": "cc51ddb6b8dac870bce3cd82288d108cd4b1df1cd933ea22ba1fb316c9af295d",
+      "node_count": 150,
+      "sole_tree_difference": "Anonymous generated ID #5 to #6 on zero-size internal ViewPager2 recycler"
+    },
+    "normalization_scope": "Only anonymous generated ID under exact zero-size recycler, zero-size named view_pager, GONE zero-size named tab_container; all other fields retained",
+    "pending_scope": "Opening only; traversal=true, focus=false, selected Choreographer frameScheduled=true; complete canonical expected opened scene must match; later strict stable required before Back",
+    "unchanged_limits_seconds": {
+      "settle_acceptance": 1,
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "live_device_operations_by_source_worker": 0,
+    "runtime_acquisition_tests_optimized": 74,
+    "focused_suite_tests_normal": 96,
+    "focused_suite_tests_optimized": 96,
+    "explicit_saved_pair_replay_executed": true,
+    "skipped_tests": 0,
+    "saved_pair_replay_limit": "Real parser/redraw caller with exact saved bytes and fake external I/O/timing; not a physical successful fast-path trial"
+  },
+  "historical_opening_readiness_command_sizes": {
+    "stock": {
+      "service_bytes": 40996,
+      "shell_argv_bytes_including_nul": 40984,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "aa10": {
+      "service_bytes": 40961,
+      "shell_argv_bytes_including_nul": 40949,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "selectors": {
+      "service_bytes": 41390,
+      "shell_argv_bytes_including_nul": 41378,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "c1": {
+      "service_bytes": 34507,
+      "shell_argv_bytes_including_nul": 34495,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    }
+  },
+  "full_table_esd_isolation_correction": {
+    "contract": "aa_full_table_esd_isolation_v1",
+    "status": "offline_review_ready_not_full_stock_admission",
+    "tests_normal": 125,
+    "tests_optimized": 125,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader"
+    ],
+    "actual_pinned_scene_pair_replayed": true,
+    "source_gate": "real Git loader and post-load gate reject uncommitted worktree; positive source-pin tests use explicit fake Git provenance",
+    "native_semantics": "mode5 prevents new hardware checks but does not cancel an older in-flight checker",
+    "quiet_seconds": 2,
+    "quiet_moved_after_verified_mode5": true,
+    "inflight_cancellation_proven": false,
+    "restore_boundary": "after complete table, final trace equality, END, kernel/state evidence and authoritative host validation",
+    "error_policy": "sticky uncertainty; existing same-target reboot; no trap restore or extra DSI",
+    "timing_accounting": "isolation, quiet, table, validation and restore included in writer_and_quiet",
+    "unchanged_limits_seconds": {
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "saved_failure_sha256": "3833a0220298d9f913c8686d7f1189d2da5eb58abcff04343f99ce29d2b17e21",
+    "saved_failure_awk_statuses": [
+      0,
+      0,
+      0,
+      51
+    ],
+    "hardware_admitted": false,
+    "candidate_admitted": false,
+    "live_device_operations": 0,
+    "documentation": "06-tools/aa_timed_runtime_20261109/esd_isolation_20261110/README.md"
+  },
+  "transition_readiness_correction": {
+    "contract": "same_trial_settings_fragment_tree_v3",
+    "base_commit": "9ee6a9fcfe168d0484e4033caa5b42edc948bfd3",
+    "tests_normal": 136,
+    "tests_optimized": 136,
+    "runtime_acquisition_subset_tests": 85,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader"
+    ],
+    "explicit_private_reference_replays_executed": true,
+    "same_run_9ee_references": {
+      "ready_raw_sha256": "4417e4b70e10b85914cc8696c2a55906cf440678963860e2cf21d04eedea2c07",
+      "retiring_raw_sha256": "3f226af0a21e614a5d4de34c7a68d927ce92bc34645c6c37e5554263e4bf0494",
+      "ready_scene_sha256": "6f85cdeed29e9e3d672438d3bcf733e1188551a4a6ccc5f1520249fd7a2bfb32",
+      "retiring_matches_opened_scene_sha256": "a6103e941432f4822c97b15c12e58c743620bb20796c253f64fd520f35a3bf5e"
+    },
+    "replay_limit": "Historical ready 0107 is a simulated later read after actual retiring 0112; no actual physical post-Back return or timing qualification is claimed",
+    "pending_scope": "Post-input only; complete canonical expected/previous context, same process/configuration; finished permitted only for previous; no action authority or digest until a new strict stable expected result",
+    "live_view_state_domain": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hard_failures": [
+      "ambiguous resumed activities",
+      "missing/malformed/duplicate fields",
+      "foreign identity/process/configuration/tree",
+      "removed root",
+      "uncreated/removed/detached/hidden fragment",
+      "destroyed manager",
+      "transport/permission error"
+    ],
+    "unchanged_limits_seconds": {
+      "settle_acceptance": 1,
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "settle_limit": "Acceptance deadline, not transport wall bound; inherited version handshake timeout unchanged",
+    "prearm_policy": "Same-version actual baseline full + prehold + 3 seconds; no incomparable prior measurement or subtraction",
+    "esd_native_execute_restore_ast_unchanged_from_base": true,
+    "generated_command_sizes_recomputed_and_unchanged": true,
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "live_device_operations": 0,
+    "commits_or_pushes": 0,
+    "proposed_publication": {
+      "modified_files": [
+        "06-tools/run_aa_timed_stock_trial.py",
+        "06-tools/aa_acquisition_validation.py",
+        "06-tools/host_source_integration_20261109/host_entrypoint.py",
+        "06-tools/test_run_aa_timed_stock_trial.py",
+        "06-tools/test_aa_video_validation.py",
+        "06-tools/aa_timed_runtime_closure.json",
+        "06-tools/AA_TIMED_INTEGRATION.md"
+      ],
+      "new_files": [],
+      "sha256_excluding_self": {
+        "06-tools/run_aa_timed_stock_trial.py": "b88638eb3a3b8bd5c8c24be2c8601d87ae87178600dcae1d83b7a474c33f395d",
+        "06-tools/aa_acquisition_validation.py": "34871459008eeb1bffb04a49d5069931f7722360d83fa5104457718361171f3f",
+        "06-tools/host_source_integration_20261109/host_entrypoint.py": "3117447385ae88d3793831947fb7120c563fac1c68bf82d19b7fab38e7b060c5",
+        "06-tools/test_run_aa_timed_stock_trial.py": "33f0b1c7f4ea3a560f475723302449ef0b3dc24b88a56b653aaa8092111f05dc",
+        "06-tools/test_aa_video_validation.py": "3bd85d940971642fce5451da1902af42be2e0e10a8aa4e77b142d41b0cfd7d18",
+        "06-tools/AA_TIMED_INTEGRATION.md": "ae74344a32e256d0027b48044bbfd787948eb2d920eb360ba08e54ccab37eca6"
+      },
+      "manifest_self_hash": "Excluded to avoid recursion; report sha256sum of this manifest separately",
+      "raw_captures_published": false
+    }
+  },
+  "missing_observation_correction": {
+    "contract": "same_trial_settings_fragment_tree_v4",
+    "base_commit": "c2cb9ec445fa9ec987c8859d1822be81dbbf477f",
+    "tests_normal": 144,
+    "tests_optimized": 144,
+    "runtime_acquisition_subset_tests": 93,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader"
+    ],
+    "external_scene_env": [
+      "AA_SCENE_STABLE_PATH",
+      "AA_SCENE_PENDING_PATH",
+      "AA_RETURN_READY_PATH",
+      "AA_RETURN_PENDING_PATH",
+      "AA_MISSING_SCENE_PATH"
+    ],
+    "explicit_private_reference_replays_executed": true,
+    "c2_missing_record": {
+      "size": 63056,
+      "sha256": "06c101b59d8d6e8e01b111febf6c06a0c5bd29ed21e5aa92e44a035051ae2d99",
+      "observation": "Stopped launcher then known-format SubSettings header and EOF; no Settings body"
+    },
+    "replay_limit": "Exact missing bytes with synthetic header-bound known contexts and synthetic later ready response; no actual physical C2 return or timing qualification",
+    "missing_scope": "Post-input, valid calibrated header identity; all present fields/blocks and tree prefixes checked before typed missing outcome; no scene/digest/action authority",
+    "strict_success": "Existing complete expected stable parser remains required before further input or qualification",
+    "stderr_policy": "dumpsys activity top 2>&1 preserves command rc; explicit access/dump diagnostics terminal even beside a valid full body",
+    "empty_or_absent_identity_retry_allowed": false,
+    "unchanged_limits_seconds": {
+      "settle_acceptance": 1,
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "settle_limit": "Acceptance deadline, not transport wall bound; inherited version handshake unchanged",
+    "prearm_policy": "Fresh same-version actual baseline full + prehold + 3 seconds; no old subtraction or fabricated latency",
+    "esd_native_execute_restore_ast_unchanged_from_base": true,
+    "other_generated_command_sizes_recomputed_and_unchanged": true,
+    "guarded_scene_command_sizes_with_128_character_token": {
+      "service_bytes": 716,
+      "shell_argv_bytes_including_nul": 704,
+      "service_limit_bytes": 65535,
+      "argv_limit_bytes": 131072
+    },
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "live_device_operations": 0,
+    "commits_or_pushes": 0
+  },
+  "proposed_publication": {
+    "modified_files": [
+      "06-tools/run_aa_timed_stock_trial.py",
+      "06-tools/aa_acquisition_validation.py",
+      "06-tools/analyze_aa_threshold_trial.py",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py",
+      "06-tools/test_run_aa_timed_stock_trial.py",
+      "06-tools/test_aa_video_validation.py",
+      "06-tools/aa_timed_runtime_closure.json",
+      "06-tools/AA_TIMED_INTEGRATION.md",
+      "06-tools/AA_VIDEO_VALIDATION.md"
+    ],
+    "new_files": [],
+    "sha256_excluding_self": {
+      "06-tools/run_aa_timed_stock_trial.py": "7d404c0535d9f070e13428a19cce95be9e23132e2e4d7040ec322024db1c3412",
+      "06-tools/aa_acquisition_validation.py": "52b7dc02545de9e6caf4be8fdea5f8e679e75b0cd5b000b8674c1a7120fcd4da",
+      "06-tools/analyze_aa_threshold_trial.py": "0d66d69a2f79d78e18de6c05836d947dd1081e04a9e45e718d2f4c6d98ef70ae",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py": "3dbae1f1560177991596347dbb9ee1eaab38395c376f6c585426413acf8fcd65",
+      "06-tools/test_run_aa_timed_stock_trial.py": "579f8041e0087728b17818cc18625fbe75bb2f253750b9e3fd4058151321a2d3",
+      "06-tools/test_aa_video_validation.py": "839ecacdb3b22b98db5a63368c5cf28d1da700b7f4145219a4bad4c9ab947bad",
+      "06-tools/AA_TIMED_INTEGRATION.md": "2a95d2a46bb561f6c3dba2ce0fe0d6a15b005566924b1a861fb92d219fb48417",
+      "06-tools/AA_VIDEO_VALIDATION.md": "8c377f0e14bb1c5d0a50645e1d9c481481db190b60a65657e4f17a501a6f2f35"
+    },
+    "manifest_self_hash": "Excluded to avoid recursion; report sha256sum of this manifest separately",
+    "raw_captures_published": false
+  },
+  "middle_diagnostic_policy": {
+    "contract": "aa_middle_optical_minimal_v1",
+    "base_commit": "1eb5c0991077bd37e506babbc133f5b177767ef4",
+    "status": "independent_offline_pass_pending_physical_control",
+    "middle_stages": [
+      "sham_stock",
+      "aa10"
+    ],
+    "omissions": [
+      "c1",
+      "selectors_after_hold"
+    ],
+    "not_measured_contract": "Exact markers only; no data, values, main_trace, callbacks, zero phases or postselectors timestamp",
+    "retained": "Full table/writer ESD; replay/redraw; before-hold selectors; completing state; full optical hold/native/state/boot/owner; trace prefix and end-hold reg_read",
+    "baseline_return_diagnostics": "C1 and before/after selectors mandatory",
+    "callback_counts": [
+      22,
+      12,
+      22
+    ],
+    "callback_total": 56,
+    "end_hold_guard": "Identical read-only owner/ESD/trace guard measured in baseline and middle; no return duplicate",
+    "prearm_policy": "Fresh baseline middle projection=full-c1-postselectors; return prehold=full-hold-end_hold_guard-postselectors; plus3seconds. Guard included once. Observation, not latency bound.",
+    "historical_1eb_timing": {
+      "middle_c1_seconds": 2.1646880358457565,
+      "middle_postselectors_seconds": 3.648456348106265,
+      "gross_removable_seconds": 5.813144383952022,
+      "counterfactual_return_c1_remaining_seconds_before_new_guard": 6.151813257019967,
+      "limit": "Not a net saving, future bound, completed return or admission"
+    },
+    "tests_normal": 155,
+    "tests_optimized": 155,
+    "runtime_acquisition_subset_tests": 104,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader"
+    ],
+    "external_scene_env": [
+      "AA_SCENE_STABLE_PATH",
+      "AA_SCENE_PENDING_PATH",
+      "AA_RETURN_READY_PATH",
+      "AA_RETURN_PENDING_PATH",
+      "AA_MISSING_SCENE_PATH"
+    ],
+    "explicit_private_reference_replays_executed": true,
+    "consumer_source_sha256": {
+      "aa_video_validation.py": "00843592492b245060e8aa3098ffd3ca7303af0f43ea67fa474c288111abcff4",
+      "aa_acquisition_validation.py": "52b7dc02545de9e6caf4be8fdea5f8e679e75b0cd5b000b8674c1a7120fcd4da",
+      "analyze_aa_threshold_trial.py": "0d66d69a2f79d78e18de6c05836d947dd1081e04a9e45e718d2f4c6d98ef70ae",
+      "analyze_p85_optical.py": "60023bb5ff44339efd4db04c96815e869e8edbd3298175a82df98629ca22a3c6",
+      "optical_spectrum.py": "414497032b763f815d1ec48eb0d00af48a0526a1f0e31012384ddd537886db7b",
+      "video_validation_split_20261109/video_validator_snapshot.py": "f5e82bcbbaa0c5cc2ca6c42071c8a008c55eddabc9b0f809cc6d14641be22923"
+    },
+    "unchanged_limits_seconds": {
+      "settle_acceptance": 1,
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "writer_esd_native_transport_recovery_unchanged": true,
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "live_device_operations": 0,
+    "git_mutations": 0,
+    "independent_reviews": {
+      "runtime_tests_normal": 155,
+      "runtime_tests_optimized": 155,
+      "scientific_consumer_tests_normal": 74,
+      "scientific_consumer_tests_optimized": 74,
+      "skipped_tests": 0,
+      "physical_admission": false
+    }
+  },
+  "selector_esd_isolation_correction": {
+    "contract": "aa_selector_esd_isolation_v1",
+    "base_commit": "e0fbba10d9b148bfa25f5bdf98ff224a001f1523",
+    "status": "author_offline_pass_pending_independent_review_physical_hold",
+    "tests_normal": 165,
+    "tests_optimized": 165,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader",
+      "test_aa_selector_esd_isolation"
+    ],
+    "consumer_tests_normal": 84,
+    "consumer_tests_optimized": 84,
+    "consumer_test_modules": [
+      "test_aa_video_validation",
+      "test_analyze_p85_optical",
+      "test_optical_spectrum",
+      "test_analyze_p85_timed_surrogate"
+    ],
+    "test_environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "06-tools:06-tools/host_source_integration_20261109",
+      "external_reference_variables": [
+        "AA_SCENE_STABLE_PATH",
+        "AA_SCENE_PENDING_PATH",
+        "AA_RETURN_READY_PATH",
+        "AA_RETURN_PENDING_PATH",
+        "AA_MISSING_SCENE_PATH"
+      ],
+      "private_references_published": false,
+      "denied_0171_accessed": false
+    },
+    "runtime_sha256": {
+      "06-tools/aa_threshold_trial.py": "e5a419b7fb03b6a1477b8937e285efa82f47392c256699eba2a079d589c5190d",
+      "06-tools/run_aa_timed_stock_trial.py": "fb9f949d7acf61a84f3a5cf0bd94d2d06071d2625f790d61455685d6454d4d2c",
+      "06-tools/aa_acquisition_validation.py": "fb45e20f585e8b5839034d90eb362e3a3d133e9ab25f020b95c6f4e732a90b5c",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py": "07bddbc66404d2d338e4ae9a23a9ab33b35a757d2296024103f6e96e0d59bfcb"
+    },
+    "held_through": "selector_trace_kernel_state_host_validation",
+    "restore_after_saved_cursor": true,
+    "restore_mutation": true,
+    "caller_panel_uncertain_preserved": true,
+    "pending_until_verified_restore": true,
+    "inflight_cancellation_proven": false,
+    "controller_return_whitelist_added": false,
+    "extra_fixed_wait_seconds": 0,
+    "host_dispatch_count_change": 0,
+    "measured_physical_overhead_seconds": null,
+    "unchanged_limits_seconds": {
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "actual_0171_cause": "unknown_without_denied_saved_trace",
+    "physical_retry": "hold",
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "pwm_hz": null,
+    "live_device_operations": 0,
+    "git_mutations": 0,
+    "modified_files": [
+      "06-tools/AA_TIMED_INTEGRATION.md",
+      "06-tools/aa_acquisition_validation.py",
+      "06-tools/aa_threshold_trial.py",
+      "06-tools/aa_timed_runtime_closure.json",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py",
+      "06-tools/host_source_integration_20261109/test_aa_source_profile.py",
+      "06-tools/run_aa_timed_stock_trial.py",
+      "06-tools/test_aa_threshold_trial.py",
+      "06-tools/test_aa_video_validation.py",
+      "06-tools/test_run_aa_timed_stock_trial.py"
+    ],
+    "new_files": [
+      "06-tools/test_aa_selector_esd_isolation.py",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/REVIEW.md",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/consumer_tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/consumer_tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110/SOURCE_FREEZE.json"
+    ],
+    "evidence_directory": "06-tools/aa_timed_runtime_20261109/selector_esd_isolation_20261110"
+  },
+  "selector_initial_snapshot_correction": {
+    "contract": "aa_selector_initial_snapshot_v1",
+    "base_commit": "1612f970e1cdad38c01e967fad014733b8aeebe6",
+    "status": "author_offline_pass_pending_independent_review_physical_requalification",
+    "tests_normal": 176,
+    "tests_optimized": 176,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader",
+      "test_aa_selector_esd_isolation",
+      "test_aa_selector_initial_snapshot"
+    ],
+    "consumer_tests_normal": 84,
+    "consumer_tests_optimized": 84,
+    "consumer_test_modules": [
+      "test_aa_video_validation",
+      "test_analyze_p85_optical",
+      "test_optical_spectrum",
+      "test_analyze_p85_timed_surrogate"
+    ],
+    "test_environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "06-tools:06-tools/host_source_integration_20261109",
+      "external_reference_variables": [
+        "AA_SCENE_STABLE_PATH",
+        "AA_SCENE_PENDING_PATH",
+        "AA_RETURN_READY_PATH",
+        "AA_RETURN_PENDING_PATH",
+        "AA_MISSING_SCENE_PATH"
+      ],
+      "private_references_published": false
+    },
+    "runtime_sha256": {
+      "06-tools/aa_threshold_trial.py": "131b35fba1e50bb36b3d0513726ae990786372e19d962b43e570d936c92d7aba",
+      "06-tools/run_aa_timed_stock_trial.py": "7ec05a551af1560a75fc1765717bf35e5e6bc5290d13df0245153c347f02fdf1",
+      "06-tools/aa_acquisition_validation.py": "2009d9d5a9845fca4fff27930ca699f58f57cf8049069f53a1dc0f9369418ad3",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py": "17c3eaae5cf34eacd89f5dc1f22c9225fed5d00857b8fed701ec789fd0d63a3a"
+    },
+    "snapshot_source": "same_existing_initial_S_after_initial_local_checks_before_isolation_or_DSI",
+    "initial_snapshot_cap_bytes": 4193280,
+    "child_cap_bytes": 4194304,
+    "outer_to_initial_rule": "unchanged_validate_safe_gap",
+    "initial_to_after_rule": "unchanged_exact_trace_delta",
+    "numeric_empty_controller_count": true,
+    "retained_provenance": [
+      "outer_before_sha256",
+      "initial_sha256",
+      "outer_event_count",
+      "initial_event_count",
+      "entry_count_before",
+      "safe_gap_events"
+    ],
+    "held_esd_and_restore_cursor_latches_unchanged": true,
+    "residual": "guard_to_initial_gap_is_host_classified_after_CHILD_not_atomic_first_dispatch_or_whole_ESD_nonoverlap_proof",
+    "new_remote_classifier": false,
+    "new_trace_capture_count": 0,
+    "extra_fixed_wait_seconds": 0,
+    "host_dispatch_count_change": 0,
+    "measured_physical_overhead_seconds": null,
+    "unchanged_limits_seconds": {
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "actual_0171_diagnosis": "one_leading_native_ESD_rc1_then_exact_seven_pages_ten_controls_no_trailing_extra",
+    "actual_0171_new_contract_rejection_verified": true,
+    "actual_missing_initial_snapshot_reconstructed": false,
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "pwm_hz": null,
+    "live_device_operations": 0,
+    "git_mutations": 0,
+    "modified_files": [
+      "06-tools/AA_TIMED_INTEGRATION.md",
+      "06-tools/aa_acquisition_validation.py",
+      "06-tools/aa_threshold_trial.py",
+      "06-tools/aa_timed_runtime_closure.json",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py",
+      "06-tools/host_source_integration_20261109/test_aa_source_profile.py",
+      "06-tools/run_aa_timed_stock_trial.py",
+      "06-tools/test_aa_threshold_trial.py",
+      "06-tools/test_aa_video_validation.py",
+      "06-tools/test_run_aa_timed_stock_trial.py"
+    ],
+    "new_files": [
+      "06-tools/test_aa_selector_initial_snapshot.py",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/REVIEW.md",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/consumer_tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/consumer_tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110/SOURCE_FREEZE.json"
+    ],
+    "evidence_directory": "06-tools/aa_timed_runtime_20261109/selector_initial_snapshot_20261110"
+  },
+  "activity_instance_selection_correction": {
+    "contract": "same_trial_settings_fragment_tree_v4",
+    "base_commit": "2140a42445fc794f7e9bbdafd3eaae61ed6a239d",
+    "status": "author_offline_pass_pending_independent_review_physical_requalification",
+    "tests_normal": 184,
+    "tests_optimized": 184,
+    "consumer_tests_normal": 84,
+    "consumer_tests_optimized": 84,
+    "skipped_tests": 0,
+    "test_modules": [
+      "test_aa_threshold_trial",
+      "test_run_aa_timed_stock_trial",
+      "test_aa_inherited_setup",
+      "test_aa_video_validation",
+      "test_aa_writer_esd_isolation",
+      "test_aa_saved_esd_failure",
+      "test_aa_source_profile",
+      "test_inert_source_loader",
+      "test_aa_selector_esd_isolation",
+      "test_aa_selector_initial_snapshot",
+      "test_aa_scene_instances"
+    ],
+    "consumer_test_modules": [
+      "test_aa_video_validation",
+      "test_analyze_p85_optical",
+      "test_optical_spectrum",
+      "test_analyze_p85_timed_surrogate"
+    ],
+    "test_environment": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "06-tools:06-tools/host_source_integration_20261109",
+      "external_reference_variables": [
+        "AA_SCENE_STABLE_PATH",
+        "AA_SCENE_PENDING_PATH",
+        "AA_RETURN_READY_PATH",
+        "AA_RETURN_PENDING_PATH",
+        "AA_MISSING_SCENE_PATH",
+        "AA_INSTANCE_SCENE_PATH"
+      ],
+      "private_references_published": false
+    },
+    "actual_saved_observation": {
+      "size": 176163,
+      "sha256": "58bcc489466c42bc18e42b5cfd8f87619eb96cbc83e2abab9aee7d5672b30741",
+      "resumed_destination_matches_current_opened_digest": "2fb7ef380b256e190d354692a1088a8aea153648439b34dbc3a806678887d729",
+      "result": "pending_only",
+      "historical_background_nodes": 170,
+      "resumed_destination_nodes": 150
+    },
+    "background_scope": "complete stopped hidden nonfocused instance; native/root/support stopped and fragment/manager state4; validate entire block before bypassing only live calibrated tree/fragment comparisons",
+    "replay_limit": "Actual0109 plus explicitly synthetic later readiness; no observed later stable target frame or timing guarantee",
+    "runtime_ast_outside_available_settings_context_unchanged": true,
+    "destination_tree_normalization_added": false,
+    "schema_changed": false,
+    "unchanged_limits_seconds": {
+      "settle_acceptance": 1,
+      "active": 37,
+      "host": 45,
+      "reserve": 8,
+      "short_watchdog": 60,
+      "overall_watchdog": 600
+    },
+    "runtime_sha256": {
+      "06-tools/run_aa_timed_stock_trial.py": "0b9a58cf84203baced88852009dcb1ebbf047363d0e8dc297f01794f055a925f",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py": "cd09bb680caa7629812ef720f63f14fe2390a36bb7f4cc84901cd29922a9bf82"
+    },
+    "physical_stock_qualified": false,
+    "candidate_admitted": false,
+    "live_device_operations": 0,
+    "git_mutations": 0,
+    "modified_files": [
+      "06-tools/run_aa_timed_stock_trial.py",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py",
+      "06-tools/AA_TIMED_INTEGRATION.md",
+      "06-tools/aa_timed_runtime_closure.json"
+    ],
+    "new_files": [
+      "06-tools/test_aa_scene_instances.py",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/REVIEW.md",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/consumer_tests_normal.txt",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/consumer_tests_optimized.txt",
+      "06-tools/aa_timed_runtime_20261109/scene_instances_20261110/SOURCE_FREEZE.json"
+    ],
+    "evidence_directory": "06-tools/aa_timed_runtime_20261109/scene_instances_20261110"
+  },
+  "historical_settings_scope_correction": {
+    "status": "independent_revision2_review_pass_offline_only",
+    "base_commit": "e9f7af5788c016b6bf60a724498e02ff29987dec",
+    "review": "06-tools/aa_timed_runtime_20261109/historical_settings_20261110/REVIEW.md",
+    "live_scene_parser_and_digest_unchanged": true,
+    "acceptance_deadline_seconds": 1.0,
+    "private_same_run_calibration_replay": "SettingsTransitionPending; exact opened calibration digest; no stable frame claimed",
+    "runtime_tests_normal": 189,
+    "runtime_tests_optimized": 189,
+    "runtime_tests_skipped_each": 4,
+    "consumer_tests_normal": 84,
+    "consumer_tests_optimized": 84,
+    "consumer_tests_skipped": 0,
+    "private_exact_replay_normal": true,
+    "private_exact_replay_optimized": true,
+    "ast_outside_observer_unchanged": true,
+    "historical_fields_bound_to_owning_sections": true,
+    "runtime_tests_each_mode": 189,
+    "runtime_skips_each_mode": 4,
+    "consumer_tests_each_mode": 84,
+    "consumer_skips": 0,
+    "independent_tests_each_mode": 85,
+    "independent_skips_each_mode": 3,
+    "independent_extra_negative_combinations": 28,
+    "independent_exact_current_run_replay_both_modes": true
+  },
+  "boot_report_serialization_correction": {
+    "status": "producer_independent_review_pass_current_pins_source_consumer_tests_pass_offline_only",
+    "executed_historical_source_commit": "03f0ed4774052e843e22e03ff85e2997e9293828",
+    "original_acquisition_sha256": "a2875aba1a9c7446eadb2272f3f6ed8c975d4ac50c183a193c9e2a1eb86a268a",
+    "original_acquisition_remains_rejected": true,
+    "strict_acquisition_validator_unchanged": true,
+    "video_finalizer_unchanged": true,
+    "producer_change": "AA setup records actual inherited preflight boot_id in report.before; shared P85 unchanged",
+    "raw_boot_corroboration": "separate original before-boot and return envelope BOOT agree with calibration; original not repaired",
+    "historical_projection_implemented": false,
+    "current_producer_physically_tested": false,
+    "candidate_admitted": false,
+    "review": "independent offline code review PASS; subsequent source pin update tested separately",
+    "evidence_directory": "06-tools/aa_timed_runtime_20261109/calibration_report_20261110",
+    "runtime_sha256": {
+      "06-tools/run_aa_timed_stock_trial.py": "f4107234d039606da3b9c3da195832d7a64a4ef1d1eb4c665615d1c928c5394c",
+      "06-tools/host_source_integration_20261109/host_entrypoint.py": "e8b46e57909396b7c1cb8d5768290ed6e868f32061a3bb454715285da76be18e"
+    },
+    "source_consumer_tests_each_mode": 71,
+    "source_consumer_skips_each_mode": 0
+  }
+}

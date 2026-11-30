@@ -41,10 +41,11 @@ PROBE
 
 This probe checks the **local** client build and the **upstream protocol**
 (41 / 0029). It cannot establish the upstream binary's package/build version.
-It does not authorize the old experiment runners or any device change. Their
-source-bound `GuardedADB.preflight()` and pins are intentionally unchanged:
-that historical preflight expects outbound SSH, which this carrier does not
-provide. Do not bypass it or rewrite its pins to run an old experiment.
+It does not authorize the old experiment runners or any device change. The
+shared `GuardedADB.preflight()` now follows this reverse carrier: active socket,
+upstream protocol 41 / 0029 and the pinned local client build. The old runners
+pin the previous `GuardedADB` source, whose preflight expected outbound SSH;
+they remain unqualified. Do not bypass or rewrite those pins for this carrier.
 
 Reidentify both models in the current session and bind to the intended device
 before any use; transport IDs can change on reconnect. Never use list order.
